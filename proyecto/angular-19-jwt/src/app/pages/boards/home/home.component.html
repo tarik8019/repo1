@@ -1,0 +1,128 @@
+<h2 class="titulo-horario" role="heading" aria-level="2">📅 Horario Aula AtecA</h2>
+
+<div class="selector-fecha">
+  <label for="fechaSemana">Selecciona fecha para ver semana:</label>
+  <input
+    type="date"
+    id="fechaSemana"
+    [(ngModel)]="fechaSeleccionada"
+    aria-describedby="fecha-help"
+    (change)="onFechaChange()"/>
+</div>
+
+<table class="tabla-horarios" role="grid" aria-label="Horario semanal aula AtecA">
+  <thead>
+    <tr>
+      <th scope="col">Hora</th>
+      <th scope="col" *ngFor="let dia of diasSemana">
+        {{ dia.nombre }}<br />
+        <time [attr.datetime]="dia.fecha | date: 'yyyy-MM-dd'">
+          {{ dia.fecha | date: 'dd/MM/yyyy' }}
+        </time>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let hora of horas">
+      <th scope="row" class="hora">{{
+  esRecreo(hora) || esJornadaPartida(hora)
+    ? obtenerDescripcionFranja(hora)
+    : getFranjaHoraria( hora)
+}}
+</th>
+      <td
+        *ngFor="let dia of diasSemana"
+        [ngClass]="{
+          recreo: esRecreo(hora),
+          'jornada-partida': esJornadaPartida(hora),
+          'dia-no-lectivo': esDiaNoLectivo(dia.fecha),
+          'reserva-pendiente': obtenerReservaPorFecha(dia.fecha, hora)?.estado === EstadoReserva.Pendiente,
+          'reserva-aprobada': obtenerReservaPorFecha(dia.fecha, hora)?.estado === EstadoReserva.Aprobada,
+          'reserva-rechazada': obtenerReservaPorFecha(dia.fecha, hora)?.estado === EstadoReserva.Rechazada,
+          clickeable: !esRecreo(hora) &&!esJornadaPartida(hora) &&  !obtenerReservaPorFecha(dia.fecha, hora)}"
+       (click)="(!esRecreo(hora) && !esJornadaPartida(hora)&& !esDiaNoLectivo(dia.fecha))? seleccionarCeldaPorFecha(dia.fecha, hora): null"
+        [attr.title]="getContenidoCelda(obtenerReservaPorFecha(dia.fecha, hora))"
+        tabindex="(!esRecreo(hora) && !esJornadaPartida(hora) && !esDiaNoLectivo(dia.fecha) && !obtenerReservaPorFecha(dia.fecha, hora)) ? '0' : null"
+        (keydown.enter)="!esRecreo(hora) && !esJornadaPartida(hora) && seleccionarCeldaPorFecha(dia.fecha, hora)"
+        [attr.role]="(!esRecreo(hora) && !esJornadaPartida(hora) &&  !esDiaNoLectivo(dia.fecha) && !obtenerReservaPorFecha(dia.fecha, hora)) ? 'button' : null"
+        [attr.aria-pressed]="(!esRecreo(hora) && !esJornadaPartida(hora) && !esDiaNoLectivo(dia.fecha) && !obtenerReservaPorFecha(dia.fecha, hora)) ? 'false' : null">
+        {{
+       esDiaNoLectivo(dia.fecha)
+       ? obtenerMotivo(formatoFechaInput(dia.fecha)) || 'Día no lectivo'
+       : esRecreo(hora) || esJornadaPartida(hora)
+      ? obtenerDescripcionFranja(hora)
+      : getContenidoCelda(obtenerReservaPorFecha(dia.fecha, hora))
+     }}
+
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Modal para crear reserva -->
+<div
+  *ngIf="mostrarSelectorGrupo"
+  class="modal-backdrop"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="modal-title">
+  <div class="modal-content" tabindex="-1">
+    <h3 id="modal-title" class="modal-title">Crear Reserva</h3>
+
+    <form (submit)="confirmarReserva(); $event.preventDefault()">
+
+      <div class="form-group-k">
+        <label for="grupo">Introduce tu grupo:</label>
+        <input
+          type="text"
+          id="grupo"
+          name="grupo"
+          [(ngModel)]="grupoSeleccionado"
+          required
+          aria-required="true"
+          placeholder="Introduce tu grupo"/>
+      </div>
+
+      <div class="form-group-k">
+        <label for="comentario">Comentario del profesor:</label>
+        <textarea
+          id="comentario"
+          name="comentario"
+          [(ngModel)]="comentarioReserva"
+          placeholder="Máximo 30 caracteres"
+          rows="3"
+          maxlength="30"
+          aria-describedby="comentario-help comentario-aviso">
+        </textarea>
+
+        <p
+          id="comentario-aviso"
+          class="aviso"
+          *ngIf="comentarioReserva.length > 30"
+          role="alert">
+          ⚠️ Máximo 30 caracteres permitidos.
+        </p>
+        <p id="comentario-help" class="contador">{{ comentarioReserva.length }}/30</p>
+      </div>
+
+      <div class="modal-buttons">
+        <button
+          type="submit"
+          class="btn-confirm"
+          [disabled]="!grupoSeleccionado"
+          aria-label="Confirmar reserva"
+          title="Confirmar reserva">
+          ✅ Confirmar
+        </button>
+        <button
+          type="button"
+          class="btn-cancel"
+          (click)="cerrarSelectorGrupo()"
+          aria-label="Cancelar reserva"
+          title="Cancelar reserva">
+          ❌ Cancelar
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

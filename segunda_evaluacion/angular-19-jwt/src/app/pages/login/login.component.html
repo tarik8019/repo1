@@ -1,0 +1,61 @@
+<div class="card-container">
+  <img
+    id="profile-img"
+    src="//ssl.gstatic.com/accounts/ui/avatar_2x.png"
+    class="profile-img-card"
+    alt="Avatar"
+  />
+
+  <!-- Formulario de login -->
+  <form #f="ngForm" (ngSubmit)="onSubmit(f)" novalidate *ngIf="!isLoggedIn">
+    <div class="form-group">
+      <label for="email">Correo electrónico</label>
+      <input
+        type="text"
+        id="email"
+        name="email"
+        [(ngModel)]="form.email"
+        required
+        #email="ngModel"
+        [ngClass]="{ 'is-invalid': f.submitted && email.invalid }"
+      />
+      <div class="invalid-feedback" *ngIf="f.submitted && email.invalid">
+        El correo electrónico es obligatorio
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Contraseña</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        [(ngModel)]="form.password"
+        required
+        minlength="6"
+        #password="ngModel"
+        [ngClass]="{ 'is-invalid': f.submitted && password.invalid }"
+      />
+      <div class="invalid-feedback" *ngIf="f.submitted && password.invalid">
+        <div *ngIf="password.errors?.['required']">La contraseña es obligatoria</div>
+        <div *ngIf="password.errors?.['minlength']">Mínimo 6 caracteres</div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <button type="submit" class="btn-block">Iniciar sesión</button>
+    </div>
+
+    <div *ngIf="f.submitted && isLoginFailed" class="alert alert-danger">
+      Error de inicio de sesión: {{ errorMessage }}
+    </div>
+  </form>
+
+  <!-- Mensaje si ya está logueado -->
+  <div *ngIf="isLoggedIn" class="alert alert-success">
+    Sesión iniciada como: {{ roles }}.
+  </div>
+
+  <!-- Botón de Google -->
+  <div id="google-button"></div>
+</div>

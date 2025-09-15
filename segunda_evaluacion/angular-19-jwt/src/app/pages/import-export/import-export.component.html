@@ -1,0 +1,13 @@
+<!-- usuario-import-export.component.html -->
+<div class="usuario-import-export-container">
+  <h2>Gestión de Usuarios</h2>
+
+  <div class="botones">
+    <!-- Botón para abrir el explorador de archivos para subir JSON -->
+    <button (click)="fileInput.click()">📤 Exportar Usuarios</button>
+    <input #fileInput type="file" accept=".json" hidden (change)="exportarUsuarios($event)" />
+
+    <!-- Botón para descargar JSON desde backend -->
+    <button (click)="importarUsuarios()">📥 Importar Usuarios</button>
+  </div>
+</div>

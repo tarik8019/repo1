@@ -1,0 +1,36 @@
+<div class="partidas-container">
+  <div class="filtros">
+    <input
+      class="input-filtro"
+      type="text"
+      placeholder="Filtrar por usuario"
+      [(ngModel)]="filtroUsuario"
+      (input)="filtrarPartidas()"
+    />
+
+    <button class="btn-toggle" (click)="alternarFiltro()">
+      {{ mostrarSoloActivas ? 'Mostrar todas' : 'Mostrar solo activas' }}
+    </button>
+  </div>
+
+  <table class="tabla-partidas">
+    <thead>
+      <tr>
+        <th>Usuario</th>
+        <th>Fecha Inicio</th>
+        <th>Fecha Fin</th>
+        <th>Puntuación</th>
+        <th>Activa</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let partida of partidasFiltradas; trackBy: trackById">
+        <td>{{ partida.userName || 'Desconocido' }}</td>
+        <td>{{ partida.fechaInicio | date: 'short' }}</td>
+        <td>{{ partida.fechaFin ? (partida.fechaFin | date: 'short') : '-' }}</td>
+        <td>{{ partida.resultado }}</td>
+        <td>{{ partida.activa ? 'Sí' : 'No' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

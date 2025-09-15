@@ -1,0 +1,107 @@
+/* Contenedor principal */
+.card-container {
+  width: 100%;
+  max-width: 380px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Imagen de perfil */
+.profile-img-card {
+  width: 100px;
+  height: 100px;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+}
+
+/* Estilos de campos */
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3f51b5;
+  box-shadow: 0 0 4px rgba(63, 81, 181, 0.3);
+}
+
+/* Validación */
+.is-invalid {
+  border-color: #e53935 !important;
+  background-color: #fff0f0;
+}
+
+.invalid-feedback {
+  color: #e53935;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Botón */
+.btn-block {
+  width: 100%;
+  padding: 10px;
+  background-color: #3f51b5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.btn-block:hover {
+  background-color: #303f9f;
+}
+
+/* Alertas */
+.alert {
+  padding: 12px;
+  margin-top: 16px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.alert-success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+}
+
+.alert-danger {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #ffcdd2;
+}
+
+/* Botón de Google */
+
+#google-button {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  min-height: 50px; /* Añadido para asegurar visibilidad */
+}

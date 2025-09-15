@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net9.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+	</PropertyGroup>
+
+		<ItemGroup>
+			<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+			<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.4" />
+			<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+		</ItemGroup>
+	<ItemGroup>
+		<Resource Include="Resources\Blue_Circle.png" />
+		<Resource Include="Resources\Red_Circle.png" />
+		<Resource Include="Resources\Green_Circle.png" />
+		<Resource Include="Resources\Yellow_Circle.png" />
+	</ItemGroup>
+	<ItemGroup>
+		  <ProjectReference Include="..\ApiRest\ApiRest.csproj" />
+		</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Converter\" />
+	  <Folder Include="Models\" />
+	</ItemGroup>
+
+</Project>

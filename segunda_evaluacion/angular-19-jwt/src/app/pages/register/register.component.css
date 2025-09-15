@@ -1,0 +1,93 @@
+/* Contenedor principal */
+.card-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Imagen de perfil */
+.profile-img-card {
+  width: 100px;
+  height: 100px;
+  display: block;
+  margin: 0 auto 20px auto;
+  border-radius: 50%;
+}
+
+/* Grupo de formulario */
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* Etiquetas */
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Campos de entrada */
+.form-control {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  transition: border-color 0.3s ease-in-out;
+}
+
+/* Campo con error */
+.is-invalid {
+  border-color: #e74c3c !important;
+  background-color: #fff5f5;
+}
+
+/* Mensaje de validación */
+.invalid-feedback {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Botón */
+.btn-submit {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+/* Alertas */
+.alert-warning {
+  margin-top: 15px;
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 12px 15px;
+  border: 1px solid #ffeeba;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.alert-success {
+  margin-top: 15px;
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px 15px;
+  border: 1px solid #c3e6cb;
+  border-radius: 5px;
+  font-size: 14px;
+}

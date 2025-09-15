@@ -1,0 +1,94 @@
+﻿<UserControl x:Class="WPF.View.PlanetViewView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:WPF.View"
+             xmlns:viewModel="clr-namespace:WPF.ViewModel"
+             xmlns:conv="clr-namespace:WPF.Helpers" 
+             mc:Ignorable="d" 
+             Background="White"
+             d:DesignHeight="600" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <conv:ImagePathConverter x:Key="ImagePathConverter"/>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />
+
+        <Style x:Key="IconButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="40"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,0,10,0"/>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Margin="20" >
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Botón Volver arriba a la izquierda -->
+        <Button Grid.Row="0" HorizontalAlignment="Left" VerticalAlignment="Top" 
+                Style="{StaticResource IconButtonStyle}" Command="{Binding VolverCommand}" 
+                Width="40" Height="40" Margin="0,0,0,10" ToolTip="Volver">
+            <Path Data="M 30,10 L 10,20 L 30,30"
+                  Stroke="SteelBlue" StrokeThickness="4"
+                  Fill="Transparent"/>
+        </Button>
+
+        <!-- Imagen del planeta centrada -->
+        <Border Grid.Row="1" HorizontalAlignment="Center" Margin="0,0,0,20" CornerRadius="8" BorderBrush="#DDD" BorderThickness="1" Padding="5">
+            <Image Width="160" Height="160"
+                   Source="{Binding ImageName, Converter={StaticResource ImagePathConverter}}"
+                   Stretch="Uniform" />
+        </Border>
+
+        <!-- Datos y botones -->
+        <StackPanel Grid.Row="2" HorizontalAlignment="Center" Width="350" >
+            <UniformGrid Columns="2" Rows="5" Margin="0,0,0,20" HorizontalAlignment="Stretch" VerticalAlignment="Top" >
+
+                <Label Content="Nombre del Planeta:" VerticalAlignment="Center" Margin="0,0,10,0" />
+                <TextBox Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+                         ToolTip="Introduce el nombre del planeta" Margin="0,0,0,5"/>
+
+                <Label Content="Tipo de Planeta:" VerticalAlignment="Center" Margin="0,0,10,0" />
+                <TextBox Text="{Binding PlanetType, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+                         ToolTip="Introduce el tipo del planeta" Margin="0,0,0,5"/>
+
+                <Label Content="Atmósfera:" VerticalAlignment="Center" Margin="0,0,10,0" />
+                <TextBox Text="{Binding Atmosphere, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+                         ToolTip="Describe la atmósfera" Margin="0,0,0,5"/>
+
+                <Label Content="Temperatura:" VerticalAlignment="Center" Margin="0,0,10,0" />
+                <TextBox Text="{Binding Temperature, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+                         ToolTip="Temperatura en grados" Margin="0,0,0,5"/>
+
+                <Label Content="Distancia:" VerticalAlignment="Center" Margin="0,0,10,0" />
+                <TextBox Text="{Binding Distance, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+                         ToolTip="Distancia desde la Tierra" Margin="0,0,0,5"/>
+
+            </UniformGrid>
+
+            <!-- Botones Importar / Exportar -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0" >
+                <Button Content="Importar JSON"
+                        Command="{Binding ImportarJsonCommand}"
+                        Width="140"
+                        Height="35"
+                        ToolTip="Importar datos desde un archivo JSON" />
+
+                <Button Content="Exportar JSON"
+                        Command="{Binding ExportarJsonCommand}"
+                        Width="140"
+                        Height="35"
+                        ToolTip="Exportar datos a un archivo JSON" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>

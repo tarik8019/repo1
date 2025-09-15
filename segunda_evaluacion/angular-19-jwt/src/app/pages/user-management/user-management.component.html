@@ -1,0 +1,38 @@
+<h2>Gestión de Usuarios</h2>
+
+<div *ngIf="successMessage" style="color: green; margin-bottom: 10px;">
+  {{ successMessage }}
+</div>
+
+<div *ngIf="errorMessage" style="color: red; margin-bottom: 10px;">
+  {{ errorMessage }}
+</div>
+
+<form [formGroup]="userForm" (ngSubmit)="submitForm()">
+  <input type="text" placeholder="Nombre" formControlName="nombre" />
+  <input type="email" placeholder="Email" formControlName="email" />
+  <button type="submit">{{ editingUser ? 'Modificar Usuario' : 'Añadir Usuario' }}</button>
+  <button type="button" (click)="resetForm()" *ngIf="editingUser">Cancelar</button>
+</form>
+
+<table border="1" style="margin-top: 20px;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Email</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users" (click)="editUser(user)" style="cursor: pointer;">
+      <td>{{ user.id }}</td>
+      <td>{{ user.nombre }}</td>
+      <td>{{ user.email }}</td>
+      <td>
+        <button (click)="deleteUser(user.id); $event.stopPropagation();">Eliminar</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+

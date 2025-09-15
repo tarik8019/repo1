@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ApiRest\\ApiRest.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "WPF\\WPF.csproj",
+        "Action": "Start",
+        "DebugTarget": "WPF"
+      }
+    ]
+  }
+]

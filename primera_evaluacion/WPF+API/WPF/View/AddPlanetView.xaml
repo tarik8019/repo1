@@ -1,0 +1,51 @@
+﻿<UserControl x:Class="WPF.View.AddPlanetView"
+              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"  
+             xmlns:local="clr-namespace:WPF.View"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             mc:Ignorable="d" 
+             Background="White"
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <Grid>
+        <StackPanel Margin="20" Width="400" HorizontalAlignment="Center">
+
+            <TextBlock Text="Nombre" Margin="5,10,5,0"/>
+            <TextBox Text="{Binding Name}" Margin="5"/>
+
+            <TextBlock Text="Distancia" Margin="5,10,5,0"/>
+            <TextBox Text="{Binding Distance}" Margin="5"/>
+
+            <TextBlock Text="Tipo de planeta" Margin="5,10,5,0"/>
+            <ComboBox SelectedItem="{Binding PlanetType}" Margin="5">
+                <ComboBox.ItemsSource>
+                    <x:Array Type="sys:String">
+                        <sys:String>Terrestrial</sys:String>
+                        <sys:String>Gas Giant</sys:String>
+                        <sys:String>Ice Giant</sys:String>
+                    </x:Array>
+                </ComboBox.ItemsSource>
+            </ComboBox>
+
+            <TextBlock Text="Atmósfera" Margin="5,10,5,0"/>
+            <TextBox Text="{Binding Atmosphere}" Margin="5"/>
+
+            <TextBlock Text="Temperatura" Margin="5,10,5,0"/>
+            <TextBox Text="{Binding Temperature}" Margin="5"/>
+            
+            <TextBlock Text="Nombre Imagen" Margin="5,10,5,0"/>
+            <ComboBox ItemsSource="{Binding PlanetNames}" 
+          SelectedItem="{Binding SelectedPlanetName}" 
+          Margin="5"/>
+
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="5">
+                <Button Content="Guardar" Command="{Binding SaveCommand}" Margin="5"/>
+                <Button Content="Cancelar" Command="{Binding CancelCommand}" Margin="5"/>
+            </StackPanel>
+
+        </StackPanel>
+    </Grid>
+</UserControl>

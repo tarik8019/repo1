@@ -1,0 +1,738 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\repository\\juegorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\repository\\juegorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\viewmodel\\juegoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodel\\juegoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\dto\\entitydto\\juegoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\dto\\entitydto\\juegoresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\dto\\entitydto\\juegodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\dto\\entitydto\\juegodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\apirest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\apirest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\models\\entity\\juegoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\models\\entity\\juegoentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\models\\dtos\\juegodto\\createjuegodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\models\\dtos\\juegodto\\createjuegodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\models\\dtos\\juegodto\\juegodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\models\\dtos\\juegodto\\juegodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\models\\entity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\models\\entity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\controllers\\juegocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\controllers\\juegocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\data\\seederservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\data\\seederservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\utils\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\utils\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\viewmodel\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodel\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\view\\dashboardview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\view\\dashboardview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\view\\importarexportarview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\view\\importarexportarview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\services\\httpjsonauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\services\\httpjsonauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\view\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\view\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\view\\juegoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\view\\juegoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\view\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\view\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\viewmodel\\importarexportarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodel\\importarexportarviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\services\\archivoservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\services\\archivoservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\interfaces\\iarchivoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\interfaces\\iarchivoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\services\\httpjsonentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\services\\httpjsonentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\interfaces\\ihttpjsonentityprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\interfaces\\ihttpjsonentityprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\dto\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\dto\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\dto\\userdto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\dto\\userdto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\dto\\userdto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\dto\\userdto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\dto\\userdto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\dto\\userdto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\interfaces\\ihttpjsonauthprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\interfaces\\ihttpjsonauthprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\apirest\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AFBA34D-CFAE-6E44-8B78-915224F279F1}|ApiRest\\ApiRest.csproj|solutionrelative:apirest\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\utils\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\utils\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|c:\\users\\salah\\desktop\\wpf\u002Bapi\\wpf\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB0C990-5604-4386-86F0-1464CAB2CDBC}|WPF\\WPF.csproj|solutionrelative:wpf\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Program.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Program.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Program.cs",
+              "RelativeToolTip": "ApiRest\\Program.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T00:35:26.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "ApiRest\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowFAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T00:19:32.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Repository\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "ApiRest\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAIwAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T00:19:23.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JuegoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Repository\\JuegoRepository.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Repository\\JuegoRepository.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Repository\\JuegoRepository.cs",
+              "RelativeToolTip": "ApiRest\\Repository\\JuegoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T00:19:14.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JuegoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\DTOs\\JuegoDTO\\JuegoDTO.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Models\\DTOs\\JuegoDTO\\JuegoDTO.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\DTOs\\JuegoDTO\\JuegoDTO.cs",
+              "RelativeToolTip": "ApiRest\\Models\\DTOs\\JuegoDTO\\JuegoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T23:23:36.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "ApiRest\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:05:10.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JuegoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\JuegoViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModel\\JuegoViewModel.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\JuegoViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModel\\JuegoViewModel.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAhwJ4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:37:06.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JuegoResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\EntityDto\\JuegoResponseDTO.cs",
+              "RelativeDocumentMoniker": "WPF\\DTO\\EntityDto\\JuegoResponseDTO.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\EntityDto\\JuegoResponseDTO.cs",
+              "RelativeToolTip": "WPF\\DTO\\EntityDto\\JuegoResponseDTO.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T23:41:49.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ApiRest\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:04:50.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateJuegoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\DTOs\\JuegoDTO\\CreateJuegoDTO.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Models\\DTOs\\JuegoDTO\\CreateJuegoDTO.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\DTOs\\JuegoDTO\\CreateJuegoDTO.cs",
+              "RelativeToolTip": "ApiRest\\Models\\DTOs\\JuegoDTO\\CreateJuegoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T23:25:29.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiRest",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\ApiRest.csproj",
+              "RelativeDocumentMoniker": "ApiRest\\ApiRest.csproj",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\ApiRest.csproj",
+              "RelativeToolTip": "ApiRest\\ApiRest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-18T23:32:49.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiRest\\appsettings.json",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\appsettings.json",
+              "RelativeToolTip": "ApiRest\\appsettings.json",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwCEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-11T13:18:08.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WPF",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\WPF.csproj",
+              "RelativeDocumentMoniker": "WPF\\WPF.csproj",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\WPF.csproj",
+              "RelativeToolTip": "WPF\\WPF.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-18T23:33:04.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JuegoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\EntityDto\\JuegoDTO.cs",
+              "RelativeDocumentMoniker": "WPF\\DTO\\EntityDto\\JuegoDTO.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\EntityDto\\JuegoDTO.cs",
+              "RelativeToolTip": "WPF\\DTO\\EntityDto\\JuegoDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:51:02.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JuegoController.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Controllers\\JuegoController.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Controllers\\JuegoController.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Controllers\\JuegoController.cs",
+              "RelativeToolTip": "ApiRest\\Controllers\\JuegoController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:04:58.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SeederService.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Data\\SeederService.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Data\\SeederService.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Data\\SeederService.cs",
+              "RelativeToolTip": "ApiRest\\Data\\SeederService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T16:50:53.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JuegoEntity.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\Entity\\JuegoEntity.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Models\\Entity\\JuegoEntity.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\Entity\\JuegoEntity.cs",
+              "RelativeToolTip": "ApiRest\\Models\\Entity\\JuegoEntity.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:43:39.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModel\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\RegisterViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModel\\RegisterViewModel.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowEEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:47:06.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\Entity\\AppUser.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Models\\Entity\\AppUser.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Models\\Entity\\AppUser.cs",
+              "RelativeToolTip": "ApiRest\\Models\\Entity\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:25:57.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:06:06.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Constantes.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Utils\\Constantes.cs",
+              "RelativeDocumentMoniker": "WPF\\Utils\\Constantes.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Utils\\Constantes.cs",
+              "RelativeToolTip": "WPF\\Utils\\Constantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:00:23.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModel\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\MainViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModel\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:06:07.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModel\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\DashboardViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModel\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:55:17.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ImportarExportarView.xaml",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\ImportarExportarView.xaml",
+              "RelativeDocumentMoniker": "WPF\\View\\ImportarExportarView.xaml",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\ImportarExportarView.xaml",
+              "RelativeToolTip": "WPF\\View\\ImportarExportarView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-18T18:10:45.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DashboardView.xaml",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\DashboardView.xaml",
+              "RelativeDocumentMoniker": "WPF\\View\\DashboardView.xaml",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\DashboardView.xaml",
+              "RelativeToolTip": "WPF\\View\\DashboardView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-12T13:55:21.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "WPF\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\TokenService.cs",
+              "RelativeToolTip": "WPF\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:44:37.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiRest\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiRest\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-18T18:16:29.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HttpJsonAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\HttpJsonAuthService.cs",
+              "RelativeDocumentMoniker": "WPF\\Services\\HttpJsonAuthService.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\HttpJsonAuthService.cs",
+              "RelativeToolTip": "WPF\\Services\\HttpJsonAuthService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T14:27:33.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginView.xaml",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\LoginView.xaml",
+              "RelativeDocumentMoniker": "WPF\\View\\LoginView.xaml",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\LoginView.xaml",
+              "RelativeToolTip": "WPF\\View\\LoginView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-18T17:23:04.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RegisterView.xaml",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\RegisterView.xaml",
+              "RelativeDocumentMoniker": "WPF\\View\\RegisterView.xaml",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\RegisterView.xaml",
+              "RelativeToolTip": "WPF\\View\\RegisterView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-18T17:47:52.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "JuegoView.xaml",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\JuegoView.xaml",
+              "RelativeDocumentMoniker": "WPF\\View\\JuegoView.xaml",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\View\\JuegoView.xaml",
+              "RelativeToolTip": "WPF\\View\\JuegoView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-12T13:52:24.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ImportarExportarViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\ImportarExportarViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModel\\ImportarExportarViewModel.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\ViewModel\\ImportarExportarViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModel\\ImportarExportarViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:01:04.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ArchivoService .cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\ArchivoService .cs",
+              "RelativeDocumentMoniker": "WPF\\Services\\ArchivoService .cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\ArchivoService .cs",
+              "RelativeToolTip": "WPF\\Services\\ArchivoService .cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:59:41.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IArchivoService.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Interfaces\\IArchivoService.cs",
+              "RelativeDocumentMoniker": "WPF\\Interfaces\\IArchivoService.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Interfaces\\IArchivoService.cs",
+              "RelativeToolTip": "WPF\\Interfaces\\IArchivoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:00:01.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IHttpJsonEntityProvider.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Interfaces\\IHttpJsonEntityProvider.cs",
+              "RelativeDocumentMoniker": "WPF\\Interfaces\\IHttpJsonEntityProvider.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Interfaces\\IHttpJsonEntityProvider.cs",
+              "RelativeToolTip": "WPF\\Interfaces\\IHttpJsonEntityProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:59:12.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\UserDto\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "WPF\\DTO\\UserDto\\RegisterDTO.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\UserDto\\RegisterDTO.cs",
+              "RelativeToolTip": "WPF\\DTO\\UserDto\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:56:12.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\UserDto\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "WPF\\DTO\\UserDto\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\UserDto\\LoginDTO.cs",
+              "RelativeToolTip": "WPF\\DTO\\UserDto\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:55:38.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ResponseApi.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\ResponseApi.cs",
+              "RelativeDocumentMoniker": "WPF\\DTO\\ResponseApi.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\ResponseApi.cs",
+              "RelativeToolTip": "WPF\\DTO\\ResponseApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T14:28:58.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HttpJsonEntityService.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\HttpJsonEntityService.cs",
+              "RelativeDocumentMoniker": "WPF\\Services\\HttpJsonEntityService.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\HttpJsonEntityService.cs",
+              "RelativeToolTip": "WPF\\Services\\HttpJsonEntityService.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:03:22.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\UserDto\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "WPF\\DTO\\UserDto\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\DTO\\UserDto\\LoginResponseDto.cs",
+              "RelativeToolTip": "WPF\\DTO\\UserDto\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:54:37.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IHttpJsonAuthProvider.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Interfaces\\IHttpJsonAuthProvider.cs",
+              "RelativeDocumentMoniker": "WPF\\Interfaces\\IHttpJsonAuthProvider.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Interfaces\\IHttpJsonAuthProvider.cs",
+              "RelativeToolTip": "WPF\\Interfaces\\IHttpJsonAuthProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:52:54.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ApiRest\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\ApiRest\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ApiRest\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T16:51:12.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Utils\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "WPF\\Utils\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Utils\\JwtHelper.cs",
+              "RelativeToolTip": "WPF\\Utils\\JwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:39:15.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "WPF\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\salah\\Desktop\\WPF\u002BAPI\\WPF\\Services\\ApiService.cs",
+              "RelativeToolTip": "WPF\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:03:06.216Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

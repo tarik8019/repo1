@@ -1,0 +1,26 @@
+<div id="app">
+  <nav class="navbar">
+    <a class="navbar-brand" routerLink="/">TarikKoder</a>
+
+    <ul class="navbar-nav mr-auto" routerLinkActive="active">
+      <li class="nav-item">
+         <a class="nav-link" routerLink="/partidas">Partidas</a>
+      </li>
+          <li class="nav-item">
+       <a class="nav-link" routerLink="/ranking">Ranking</a>
+        </li>
+       
+    </ul>
+
+
+    <ul class="navbar-nav ml-auto" *ngIf="isLoggedIn">
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/profile">{{ email }}</a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <router-outlet></router-outlet>
+  </div>
+</div>

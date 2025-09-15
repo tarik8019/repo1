@@ -1,0 +1,130 @@
+/* Estilo base para cuerpo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdfdfd;
+  color: #212121;
+  margin: 0;
+  padding: 0;
+}
+
+/* Título */
+h2 {
+  text-align: center;
+  font-size: 28px;
+  margin: 30px 0 20px;
+  color: #1a1a1a;
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  background-color: #fff;
+  padding: 25px;
+  margin: 0 auto 30px;
+  border-radius: 8px;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Inputs */
+input[type='text'],
+input[type='email'] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #212121;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+/* Botones del formulario */
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+button[type='submit'] {
+  background-color: #007bff;
+  color: #fff;
+}
+
+button[type='submit']:hover {
+  background-color: #0056b3;
+}
+
+button[type='button'] {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+button[type='button']:hover {
+  background-color: #cacaca;
+}
+
+/* Tabla */
+table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: #f2f2f2;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 15px;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+td button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+td button:hover {
+  background-color: #a71d2a;
+}
+
+/* Para pantallas pequeñas */
+@media (max-width: 600px) {
+  form, table {
+    width: 95%;
+  }
+
+  input, button {
+    font-size: 14px;
+  }
+
+  th, td {
+    font-size: 14px;
+  }
+}
